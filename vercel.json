@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "src/app/api/stocks/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/prediction/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/history/route.ts": {
+      "maxDuration": 10
+    }
+  }
+}

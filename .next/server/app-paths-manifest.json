@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/api/history/route": "app/api/history/route.js",
+  "/api/stocks/route": "app/api/stocks/route.js",
+  "/api/prediction/route": "app/api/prediction/route.js"
+}
